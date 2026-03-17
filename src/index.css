@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --terminal-bg: #1a1b2e;
+  --terminal-accent: #7aa2f7;
+  --terminal-text: #c0caf5;
+  font-family: 'JetBrains Mono', 'Fira Code', monospace;
+}
+
+.dracula {
+  --terminal-bg: #282a36;
+  --terminal-accent: #bd93f9;
+  --terminal-text: #f8f8f2;
+}
+
+.nord {
+  --terminal-bg: #2e3440;
+  --terminal-accent: #88c0d0;
+  --terminal-text: #d8dee9;
+}
+
+.gruvbox {
+  --terminal-bg: #282828;
+  --terminal-accent: #fabd2f;
+  --terminal-text: #ebdbb2;
+}
+
+.matrix {
+  --terminal-bg: #000000;
+  --terminal-accent: #00ff00;
+  --terminal-text: #00ff00;
+}
+
+body {
+  margin: 0;
+  background-color: var(--terminal-bg);
+  color: var(--terminal-text);
+  min-width: 320px;
+  min-height: 100vh;
+  overflow: hidden;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#root {
+  width: 100%;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.animate-blink {
+  animation: blink 1s step-start infinite;
+}
